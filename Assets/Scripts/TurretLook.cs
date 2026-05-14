@@ -17,5 +17,10 @@ public class TurretLook : MonoBehaviour
     void Update() 
     {
         transform.LookAt(player);
+        if(laserSwitch.lasersAreOff)
+        {
+            laser.SetActive(false);
+            return;
+        }
     }
 }
